@@ -2,7 +2,7 @@
    MAR Y CHELAS — CACHÉ INDEPENDIENTE
 ========================================================= */
 
-const CACHE_PREFIX = "mar-y-chelas-";
+const CACHE_PREFIX = "mar-y-chelas-mariscos-";
 const CACHE_NAME = CACHE_PREFIX + "v4";
 
 const ARCHIVOS = [
